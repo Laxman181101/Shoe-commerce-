@@ -1,0 +1,11 @@
+module.exports = {
+  USER_ROLES: {
+    USER: 'USER',
+    SUPER_ADMIN: 'SUPER_ADMIN',
+    DELIVERY_AGENT: 'DELIVERY_AGENT'
+  },
+  USER_STATUS: {
+    ACTIVE: 'ACTIVE',
+    BLOCKED: 'BLOCKED'
+  }
+};
